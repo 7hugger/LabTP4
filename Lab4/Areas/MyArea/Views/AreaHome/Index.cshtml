@@ -1,0 +1,17 @@
+@{
+    ViewBag.Title = "MyArea";
+}
+
+<h2>Область MyArea</h2>
+
+<p>Вы находитесь в области <b>MyArea</b></p>
+
+<p>
+    @Html.ActionLink("Перейти Main/Start1 (usvar = Привет)",
+                     "Start1", "Main",
+                     new { area = "", usvar = "Привет из области" }, null)
+    <br /><br />
+    @Html.ActionLink("Перейти Main/Start1 без usvar",
+                     "Start1", "Main",
+                     new { area = "" }, null)
+</p>

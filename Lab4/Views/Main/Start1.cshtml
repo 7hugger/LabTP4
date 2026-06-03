@@ -1,0 +1,20 @@
+@model string
+
+@{
+    ViewBag.Title = "Главная";
+}
+
+<h2>Метод Start1</h2>
+
+<div class="result">
+    <b>Результат:</b><br /><br />
+    @Model
+</div>
+
+<p>
+    @Html.ActionLink("Без usvar", "Start1", "Main", new { area = "" }, null)
+    <br /><br />
+    @Html.ActionLink("usvar = Hello", "Start1", "Main", new { area = "", usvar = "Hello" }, null)
+    <br /><br />
+    @Html.ActionLink("Перейти в MyArea", "Index", "AreaHome", new { area = "MyArea" }, null)
+</p>
